@@ -1,10 +1,23 @@
 {
-    "scripts": {
-        "dev": "next dev"
-    },
-    "dependencies": {
-        "next": "^15.5.4",
-        "react": "^19.1.1",
-        "react-dom": "^19.1.1"
-    }
+  "name": "react-foundations",
+  "version": "1.0.0",
+  "description": "React Foundations project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "keywords": [
+    "react",
+    "nextjs"
+  ],
+  "author": "",
+  "license": "MIT"
 }
